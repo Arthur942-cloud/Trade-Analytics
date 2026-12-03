@@ -1,0 +1,280 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Export model: skin-care preparations (HS 330499)</title>
+<style>
+:root{--bg:#fff;--card:#f4f6f8;--tx:#1b2430;--mu:#5d6b7a;--ac:#0f6e8c;--ok:#1a7f4b;--bad:#b3261e;--bd:#d8dee4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10161c;--card:#19212a;--tx:#e6ebf0;--mu:#93a1b0;--ac:#5cc2e0;--ok:#4fcf8a;--bad:#ff8a80;--bd:#2b3743;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10161c;--card:#19212a;--tx:#e6ebf0;--mu:#93a1b0;--ac:#5cc2e0;--ok:#4fcf8a;--bad:#ff8a80;--bd:#2b3743;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1000px;margin:0 auto;padding:16px}h1{font-size:22px;margin:4px 0}h2{font-size:17px;margin:0 0 8px;color:var(--ac)}
+.sub{color:var(--mu);margin:0 0 14px}.card{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:14px;margin:12px 0}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.k{background:var(--bg);border:1px solid var(--bd);border-radius:8px;padding:8px 10px}
+.k b{display:block;font-size:19px}.k span{color:var(--mu);font-size:12px}
+label{display:block;font-size:13px;color:var(--mu)}input[type=range]{width:100%}input[type=number],select{width:100%;padding:6px;border:1px solid var(--bd);border-radius:6px;background:var(--bg);color:var(--tx)}
+.w{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:5px 8px;border-bottom:1px solid var(--bd);text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left}
+.win{color:var(--ok);font-weight:600}.neg{color:var(--bad)}.confirmed-note{color:var(--ok);font-size:12px;font-weight:600}.note{font-size:12px;color:var(--mu)}
+#sum{position:sticky;top:0;z-index:5;background:var(--bg);padding-top:6px}
+
+.fob-explainer{margin:10px 0;padding:12px 14px;border:1px solid var(--ac);border-left:4px solid var(--ac);border-radius:10px;background:var(--card)}
+.fob-explainer p{margin:6px 0 0;font-size:13px;line-height:1.5;color:var(--mu)}
+</style></head><body><main>
+<h1>Export business model: skin-care and beauty preparations</h1>
+<p class="sub">HS 330499 · ITC Trade Map data, 2020–2025 · change any input and the plan recalculates</p>
+
+<div id="sum" class="card"><h2>Summary</h2><div class="g" id="kp"></div></div>
+
+<div class="card"><h2>1. Product and code</h2><p style="margin:0">HS 330499: beauty or make-up preparations and preparations for the care of the skin (other than medicaments), incl. sunscreen or suntan preparations; excl. lip and eye make-up, manicure or pedicure preparations and powders. Analysed at the 6-digit level, as assigned.</p></div>
+
+<div class="card"><h2>2. India’s edge (2025)</h2><div class="g">
+<div class="k"><b>$253 M</b><span>India’s exports, world total $60.7 B</span></div>
+<div class="k"><b>0.42%</b><span>India’s share · rank 27 (rank 21 in 2024)</span></div>
+<div class="k"><b class="neg">0.23</b><span>RCA (above 1 = advantage); 0.15 in 2020</span></div>
+<div class="k"><b>$5.42/kg</b><span>India unit value vs $20.15 world average</span></div></div>
+<p class="note">Reading: no scale or RCA advantage; India competes as a low-price supplier (27% of the world average price, close to China at $8.5 and the Netherlands at $7.8). The 2023 export spike came from the UAE and Hong Kong and has since unwound. ESI using 2020–2025 destination-wise exports: South Korea (38.19) and France (38.16) were India’s closest export-pattern rivals in 2025; USA scored 29.30.</p></div>
+
+<div class="card"><h2>3. Market choice: weighted scorecard</h2>
+<div class="g" id="wts"></div>
+<p class="note">Each criterion is scaled 0–100 across the five shortlisted markets (higher is better), then weighted. Weights are normalised to 100%.</p>
+<div class="w"><table id="sc"></table></div>
+<p id="rob" style="margin:8px 0 0"></p>
+<label style="margin-top:8px">Choose market (defaults to the top score)<select id="mk"></select></label></div>
+
+<div class="card"><h2>4. How much: volume and money</h2><div class="g" id="inp"></div><div class="fob-explainer"><b>FOB price explained</b><p>Your FOB price is the export selling price when the goods are loaded on board the vessel at the named Indian port (for example, Chennai). It includes your product and export-side costs up to loading. It excludes main ocean freight, insurance after loading and German import charges. The current sample input is <b>$8.00/kg FOB</b>. Freight and insurance are modelled separately in Section 8.</p></div>
+<div class="w" style="margin-top:10px"><table id="st"></table></div>
+<p class="note" id="td"></p><div class="g" id="shareImpact"><div class="k"><span>Maximum volume at selected market share</span><b id="shareCap">—</b></div><div class="k"><span>Export plan as % of market imports</span><b id="shareUsed">—</b></div><div class="k"><span>Remaining volume headroom</span><b id="shareHeadroom">—</b></div></div><p class="note">Enter percentage points: type 0.05 for 0.05% (not 5). Changing this value immediately recalculates the maximum addressable kg, export share and remaining headroom; it does not directly change price, revenue or profit. To change financial results, adjust weekly volume or supply weeks.</p><p class="note">Effective supply weeks after downtime: <b id="effectiveWeeks"></b>. Seasonality-adjusted volume is used in revenue, profit and scenario calculations.</p></div>
+
+<div class="card"><h2>5. Tariff calculator: how duties affect the export price</h2>
+<p class="note">Purpose: enter the applied tariff rates for the destination selected in Section 3 and compare India with China and South Korea. Sample Germany inputs: India MFN/applied 0%, India currently applicable preferential rate 0% (not an FTA concession), China 0%, South Korea 0%. Enter the NTM count only when verified from MacMap.</p><p class="note"><b>Where to see the result:</b> the calculated output appears immediately below these fields in the line beginning “Selected destination”. It shows the tariff-adjusted indicative price using the FOB price from Section 4.</p>
+<div class="g" id="acc"></div>
+<p id="ac2" style="margin:8px 0 0"></p>
+<p class="note">Calculation: indicative price after tariff = Section 4 FOB price × (1 + applicable tariff rate ÷ 100). With an $8.00/kg FOB price and a 0% tariff, the indicative price remains $8.00/kg. This is a simplified border-price illustration, not a complete landed-cost calculation; VAT, customs fees and logistics are handled separately.</p></div>
+<p class="note">Sources: ITC Trade Map (imports, exports, unit values, 2020–2025). Shares compare India’s reported exports with each market’s reported imports, so they are approximate. Cost, price, capacity and fixed costs are editable assumptions, not data.</p>
+
+<div class="card"><h2>6. Export similarity: rival markets (ESI)</h2>
+<p class="note">Finger–Kreinin Export Similarity Index calculated from the uploaded 2020–2025 HS 330499 export-value files. Destination share = destination export value ÷ exporter’s World export value × 100. ESI = Σ min(India destination share, comparator destination share). Partner codes are matched across exporters. Scores range from 0 to 100; a higher score means more similar destination patterns.</p>
+<div class="g">
+<label>Choose year<select id="esiYear">
+<option>2020</option><option>2021</option><option>2022</option><option>2023</option><option>2024</option><option selected>2025</option>
+</select></label>
+<label>Focus competitor<select id="esiRival">
+<option value="France">France</option><option value="South Korea">South Korea</option><option value="USA">USA</option>
+</select></label>
+<div class="k"><span>Selected ESI score</span><b id="esiFocus">38.16</b></div>
+<div class="k"><span>Closest rival that year</span><b id="esiLeader">South Korea · 38.19</b></div>
+</div>
+<div class="w"><table id="esiTable">
+<tr><th>Year</th><th>France</th><th>South Korea</th><th>USA</th></tr>
+<tr><td>2020</td><td>32.26</td><td>16.64</td><td>25.00</td></tr>
+<tr><td>2021</td><td>35.69</td><td>18.20</td><td>27.65</td></tr>
+<tr><td>2022</td><td>29.52</td><td>20.61</td><td>20.55</td></tr>
+<tr><td>2023</td><td>16.62</td><td>25.80</td><td>13.47</td></tr>
+<tr><td>2024</td><td>25.02</td><td>29.18</td><td>19.47</td></tr>
+<tr><td><b>2025</b></td><td><b>38.16</b></td><td><b>38.19</b></td><td><b>29.30</b></td></tr>
+</table></div>
+<div id="esiBars" class="g" style="margin-top:10px"></div>
+<p class="note" id="esiInterpretation">2025: India’s destination mix is most similar to South Korea and France, which are almost tied.</p>
+<p class="note">Interpretation limitation: ESI measures similarity in export destination distribution, not product quality, price competitiveness or direct product overlap. Source: uploaded ITC Trade Map HS 330499 export-value files for India, France, South Korea and the USA, 2020–2025. World partner row excluded from destination matching.</p></div>
+
+<div class="card"><h2>7. Can we get in? Regulatory requirements, trade remedies and fallback</h2><p class="note"><b>Purpose of Section 7:</b> Section 5 calculates the tariff effect on price. Section 7 explains the non-price conditions for entering the market: mandatory product rules, documentation, possible trade restrictions and the fallback-market requirements. Its output is an evidence-based market-entry assessment, not another price calculator.</p>
+<h3 style="font-size:15px;margin:8px 0">Germany – tariff position</h3>
+<p class="confirmed-note">Verified research finding: EU third-country / ERGA OMNES customs duty for HS 3304.99 is 0%. This standard rate applies to India and China. South Korea’s applicable rate is also 0%; therefore, no customs-duty advantage changes this comparison.</p>
+<p class="note">India’s EU–India FTA negotiations concluded in January 2026, but the agreement has not entered into force. The currently applicable standard rate is 0%; do not model a proposed future FTA concession as an applied preference.</p>
+<h3 style="font-size:15px;margin:12px 0 6px">Germany – three material cosmetics compliance requirements</h3>
+<div class="w"><table id="ntmTable"></table></div>
+<p class="note">These are three important obligations under Regulation (EC) No 1223/2009. They are not the complete MacMap NTM inventory and must not be presented as the total NTM count. They are treated here as technical/product compliance requirements; do not automatically classify cosmetics safety rules as SPS.</p>
+<p class="note">Official sources: <a href="https://eur-lex.europa.eu/eli/reg/2009/1223/oj/eng" target="_blank" rel="noopener">EU Cosmetics Regulation 1223/2009</a> · <a href="https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-product-notification-portal_en" target="_blank" rel="noopener">European Commission CPNP portal</a> · <a href="https://ec.europa.eu/taxation_customs/dds2/taric/taric_consultation.jsp?Lang=en" target="_blank" rel="noopener">EU TARIC</a>.</p>
+<h3 style="font-size:15px;margin:12px 0 6px">Trade remedies and Saudi fallback</h3>
+<p class="note">Trade remedies: no product-specific anti-dumping, countervailing or safeguard measure has been confirmed in the sources reviewed. This is not a definitive “zero measures” finding; the detailed TARIC line should be checked before final submission.</p>
+<p class="note">Saudi Arabia fallback: the tariff-adjusted indicative price is recalculated below from the editable Saudi tariff input and the Section 4 FOB price. SFDA guidance requires cosmetics to be listed through GHAD and includes product label/artwork and ingredient information in the notification process. Confirm the applied rate against the exact Saudi national tariff line before final submission.</p>
+<p class="note">Official Saudi sources: <a href="https://www.sfda.gov.sa/en/regulations/guidance-and-requirements-cosmetic-product-notification" target="_blank" rel="noopener">SFDA cosmetics notification guidance</a> · <a href="https://my.gov.sa/en/services/19166" target="_blank" rel="noopener">ZATCA customs tariff inquiry</a>.</p>
+<div class="g" id="accessInputs"></div>
+<div class="fob-explainer" style="margin-top:12px" id="section7Figure">
+  <b>Figure 7. Live customs-duty comparison (HS 330499)</b>
+  <p class="note">The comparison updates when the Section 4 FOB price or Saudi Arabia tariff input changes.</p>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:end;margin:14px 0">
+    <div>
+      <div style="display:flex;justify-content:space-between;font-size:13px"><b>Germany</b><span id="s7GermanyRate">0% duty</span></div>
+      <div style="height:18px;background:#e8edf2;border-radius:5px;margin:6px 0 10px;overflow:hidden"><div id="s7GermanyBar" style="height:100%;width:0%;background:#526b83"></div></div>
+      <div style="font-size:13px">Tariff-adjusted price: <b id="s7GermanyPrice">US$8.00/kg</b></div>
+      <div class="note">Duty added: <b id="s7GermanyDuty">US$0.00/kg</b></div>
+    </div>
+    <div>
+      <div style="display:flex;justify-content:space-between;font-size:13px"><b>Saudi Arabia</b><span id="s7SaudiRate">5% duty</span></div>
+      <div style="height:18px;background:#e8edf2;border-radius:5px;margin:6px 0 10px;overflow:hidden"><div id="s7SaudiBar" style="height:100%;width:100%;background:#526b83"></div></div>
+      <div style="font-size:13px">Tariff-adjusted price: <b id="s7SaudiPrice">US$8.40/kg</b></div>
+      <div class="note">Duty added: <b id="s7SaudiDuty">US$0.40/kg</b></div>
+    </div>
+  </div>
+  <p class="note" id="s7FigureNote">At the stated FOB price, the tariff adds US$0.40/kg at the border, before freight, insurance, VAT and other import charges. This is an illustrative border-price comparison, not a complete landed-cost quote.</p>
+</div>
+<p class="note">Data completeness: exact Germany MacMap NTM count and detailed trade-remedy confirmation remain unpopulated because the corresponding filtered official extracts have not been verified. The Saudi 5% tariff is an assignment input supplied by the user and should be cross-checked against the exact national tariff line. The regulatory requirements above are evidence-based examples, not substitutes for those extracts.</p><div class="fob-explainer"><b>Section 7 decision output</b><p><b>Germany:</b> standard customs duty is 0%; tariff-adjusted indicative price is <b id="s7DecisionGermany">US$8.00/kg</b>. Entry requires an EU Responsible Person, safety assessment/PIF, CPNP notification and compliant labelling. <b>Saudi Arabia:</b> applied tariff input is <b id="s7DecisionRate">5%</b>; tariff-adjusted indicative price is <b id="s7DecisionSaudi">US$8.40/kg</b>. It remains a possible fallback subject to GHAD listing, conformity requirements and verification of the exact tariff line. Complete the outstanding official database checks before treating either route as fully cleared.</p></div></div>
+
+<div class="card"><h2>8. Logistics and landed-cost estimate</h2>
+<div class="g" id="logisticsInputs"></div>
+<div class="g" id="logisticsResults"></div>
+<p class="note">The prefilled figures are editable illustrative sea-freight estimates for a Chennai/Nhava Sheva–Hamburg shipment. Replace them with a dated freight-forwarder quote when available.</p><p class="note">Logistics inputs are estimates. Landed-cost estimate is FOB price + freight/insurance/other costs per kg; it excludes duties and taxes unless entered separately.</p></div>
+
+<div class="card"><h2>9. Risk register and contingency</h2>
+<div class="w"><table id="riskTable"><tr><th>Risk</th><th>Why it matters</th><th>Mitigation / trigger</th></tr>
+<tr><td>Price pressure</td><td>India's unit value is below the world average; margins may be squeezed.</td><td>Validate buyer price and cost quotations; do not accept orders below break-even price.</td></tr>
+<tr><td>Regulatory compliance</td><td>EU cosmetics requirements can delay market entry or create compliance costs.</td><td>Confirm Responsible Person, safety assessment, product information file and notification before shipment.</td></tr>
+<tr><td>Demand / seasonality</td><td>Actual orders may not support a constant 40-week plan.</td><td>Use confirmed purchase orders and adjust operating weeks / seasonal factor.</td></tr>
+<tr><td>Logistics disruption</td><td>Transit delays and freight volatility affect delivery and landed cost.</td><td>Obtain forwarder quotes, allow buffer time and identify an alternate sailing / port.</td></tr>
+<tr><td>Currency risk</td><td>USD/EUR/INR movements can change realised margins.</td><td>Quote validity periods, review FX exposure and consider a suitable hedge with the bank.</td></tr>
+</table></div>
+<p><b>Contingency:</b> Germany is the primary market under the base scorecard; Saudi Arabia is the fallback candidate. Saudi tariff classification and full NTM checks should be completed before switching.</p></div>
+
+</main>
+<script>
+// m: name, imports 2025 (USD K), imports 2020 (USD K), unit value USD/kg, India exports 2025 (USD K)
+const M=[["United States of America",5147276,3025551,15.38,34956],["United Kingdom",2443654,1414704,17.11,7156],["Germany",2978746,1609789,20.85,1292],["Netherlands",1358748,778825,14.35,5883],["Saudi Arabia",797147,434232,12.64,8198]];
+const D=M.map(([n,i,j,u,x])=>({n,i,g:((i/j)**.2-1)*100,u,s:x/i*100,x}));
+const W=[["Import value",30],["5-yr growth",30],["Unit value",15],["India’s share",25]],ALT=[15,15,20,50];
+const $=id=>document.getElementById(id),f=(x,d=0)=>Number(x).toLocaleString("en-US",{maximumFractionDigits:d,minimumFractionDigits:d}),
+$$=x=>(x<0?"-$":"$")+f(Math.abs(x));
+$("wts").innerHTML=W.map((w,i)=>`<label>${w[0]}: <b id="wv${i}"></b><input type="range" id="w${i}" min="0" max="100" value="${w[1]}"></label>`).join("");
+const IN=[["upw","Units (kg) per week",1500,100],["wk","Weeks of supply",40,1],["pr","Price, USD/kg (FOB)",8,.1],["co","Cost, USD/kg",5.5,.1],["fx","Fixed costs, USD/yr",60000,1000],["sh","Realistic share of market imports (%) — e.g. 0.05 = 0.05%",.05,.01],["sf","Seasonal demand factor, %",100,1],["dt","Downtime, weeks",0,1]];
+$("inp").innerHTML=IN.map(a=>`<label>${a[1]}<input type="number" id="${a[0]}" value="${a[2]}" step="${a[3]}"></label>`).join("");
+const AC=[["mfn","India MFN / applied tariff, %","0"],["pf","India preferential tariff, %","0"],["r1","Rival 1 tariff, % (China)","0"],["r2","Rival 2 tariff, % (South Korea)","0"],["ntm","Applicable NTM count (MacMap)",""]];
+$("acc").innerHTML=AC.map(a=>`<label>${a[1]}<input type="number" id="${a[0]}" value="${a[2]}" ${a[0]==="ntm"?'placeholder="Not verified"':''} step="0.1"></label>`).join("");
+$("mk").innerHTML=D.map((d,i)=>`<option value="${i}">${d.n}</option>`).join("");
+let manual=false;$("mk").onchange=()=>{manual=true;run()};
+function score(w){const t=w.reduce((a,b)=>a+b,0)||1,K=["i","g","u","s"];
+const mm=K.map(k=>{const v=D.map(d=>d[k]);return[Math.min(...v),Math.max(...v)]});
+return D.map(d=>K.reduce((a,k,j)=>a+w[j]/t*(mm[j][1]==mm[j][0]?50:(d[k]-mm[j][0])/(mm[j][1]-mm[j][0])*100),0))}
+function run(){const w=W.map((_,i)=>+$("w"+i).value),t=w.reduce((a,b)=>a+b,0)||1;
+w.forEach((v,i)=>$("wv"+i).textContent=Math.round(v/t*100)+"%");
+const S=score(w),A=score(ALT),top=S.indexOf(Math.max(...S)),topA=A.indexOf(Math.max(...A));
+if(!manual)$("mk").value=top;const c=+$("mk").value;
+$("sc").innerHTML="<tr><th>Market</th><th>Imports $M</th><th>CAGR</th><th>$/kg</th><th>India share</th><th>Score</th><th>Alt. weights</th></tr>"+D.map((d,i)=>`<tr><td class="${i==top?"win":""}">${d.n}</td><td>${f(d.i/1e3)}</td><td>${f(d.g,1)}%</td><td>${f(d.u,2)}</td><td>${f(d.s,2)}%</td><td class="${i==top?"win":""}">${f(S[i],1)}</td><td>${f(A[i],1)}</td></tr>`).join("");
+$("rob").innerHTML=`Robustness check (alternative weights ${ALT.join("/")}% value/growth/unit value/share): top market is <b>${D[topA].n}</b> — ${topA==top?"same as the base case, so the choice is stable":"different from the base case, so the choice is sensitive to weights"}.`;
+const m=D[c],u=+$("upw").value,k=+$("wk").value,p=+$("pr").value,co=+$("co").value,fx=+$("fx").value,sh=+$("sh").value;
+const sf=+$("sf").value,dt=+$("dt").value;
+ const effectiveWeeks=Math.max(0,k-dt),vol=u*effectiveWeeks*Math.max(0,sf)/100,rev=vol*p,pf=rev-vol*co-fx,be=p>co?fx/(p-co):Infinity;
+const sc=[["Base",1,1,1],["Price −20%",1,.8,1],["Volume −40%",.6,1,1],["Severe: price −20%, volume −40%, cost +15%",.6,.8,1.15]];
+const R=sc.map(s=>{const v=vol*s[1],pp=p*s[2],cc=co*s[3];return[s[0],v,v*pp-v*cc-fx]}),worst=Math.min(...R.map(r=>r[2]));
+$("st").innerHTML="<tr><th>Scenario</th><th>Volume kg</th><th>Profit</th></tr>"+R.map(r=>`<tr><td>${r[0]}</td><td>${f(r[1])}</td><td class="${r[2]<0?"neg":""}">${$$(r[2])}</td></tr>`).join("");
+const mt=m.i/m.u*1e3,cap=mt*sh/100,actualShare=mt>0?vol/mt*100:0,headroom=cap-vol;
+$("effectiveWeeks").textContent=f(effectiveWeeks,1);
+$("td").innerHTML=`Top-down check: ${m.n} imported about ${f(mt/1e3)} tonnes in 2025. At a realistic share of <b>${f(sh,3)}%</b>, the maximum export volume is <b>${f(cap)} kg</b>. Your planned volume is <b>${f(vol)} kg</b> (${f(actualShare,3)}% of imports), so the plan is ${vol<=cap?"within the selected market-share limit":'<b class="neg">above the selected market-share limit</b>'}.`;
+$("shareCap").textContent=f(cap)+" kg";
+$("shareUsed").textContent=f(actualShare,3)+"%";
+$("shareHeadroom").textContent=(headroom>=0?"+":"")+f(headroom)+" kg";
+$("shareHeadroom").className=headroom>=0?"win":"neg";
+const duty=+$("mfn").value,dp=+$("pf").value;
+$("ac2").innerHTML=`Landed price per kg at India’s preferential rate: <b>$${f(p*(1+dp/100),2)}</b> (MFN: $${f(p*(1+duty/100),2)}); ${m.n} average import unit value is $${f(m.u,2)}/kg. Recorded non-tariff measures: ${f($("ntm").value)}.`;
+$("kp").innerHTML=[["Chosen market",m.n],["Volume",f(vol)+" kg"],["Revenue",$$(rev)],["Profit",$$(pf)],["Break-even",isFinite(be)?f(be)+" kg":"n/a"],["Worst-case profit",$$(worst)]].map(x=>`<div class="k"><span>${x[0]}</span><b class="${x[0]=="Profit"&&pf<0||x[0]=="Worst-case profit"&&worst<0?"neg":""}" style="font-size:16px">${x[1]}</b></div>`).join("")}
+
+// ESI results are displayed in the calculated 2020–2025 table above.
+const makeField=(id,label,type="number",value="") =>
+  `<label>${label}<input type="${type}" id="${id}" value="${value}" ${type==="number"?'step="any"':''}></label>`;
+
+$("accessInputs").innerHTML=[
+  makeField("saudiTariff","Saudi Arabia applied tariff, %","number","5"),
+  makeField("tradeRemedy","Trade-remedy verification note","text","No product-specific measure confirmed; TARIC line check required"),
+  makeField("accessSource","Source / retrieval date","text","EU Access2Markets, EU Cosmetics Regulation, SFDA guidance")
+].join("");
+
+const ntmRows=[
+  ["EU Responsible Person (Reg. 1223/2009, Art. 4)","TBT","Appoint an EU-established Responsible Person for imported cosmetics; importer may take this role or appoint an authorised EU entity.","Local representative / importer agreement; compliance responsibility and cost."],
+  ["Cosmetic Product Safety Report + Product Information File (Arts. 10–11)","TBT","Complete a pre-market safety assessment and maintain a Product Information File, including the safety report and manufacturing/GMP information.","Testing, safety assessor, technical dossier and ongoing record-keeping costs."],
+  ["CPNP notification + product labelling (Arts. 13, 19)","TBT","Responsible Person submits product details electronically before placing on EU market; comply with mandatory label particulars and warnings.","Pre-launch administrative work; artwork/translation changes and launch delay risk."]
+];
+$("ntmTable").innerHTML="<tr><th>Measure</th><th>Classification</th><th>Exporter requirement</th><th>Business impact</th></tr>"+
+ntmRows.map((r,i)=>`<tr><td><input id="ntmName${i+1}" value="${r[0].replace(/"/g,'&quot;')}"></td><td><select id="ntmType${i+1}"><option value="TBT" selected>TBT</option><option>SPS</option><option>Licensing</option><option>Other</option></select></td><td><input id="ntmReq${i+1}" value="${r[2].replace(/"/g,'&quot;')}"></td><td><input id="ntmImpact${i+1}" value="${r[3].replace(/"/g,'&quot;')}"></td></tr>`).join("");
+
+$("logisticsInputs").innerHTML=[
+  makeField("originPort","Origin port","text","Chennai / Nhava Sheva"),
+  makeField("destPort","Destination port","text","Hamburg / Bremerhaven"),
+  makeField("transitDays","Estimated transit time (days)","number","28"),
+  makeField("freightShipment","Freight cost per shipment (USD)","number","1800"),
+  makeField("insuranceShipment","Insurance per shipment (USD)","number","150"),
+  makeField("otherShipment","Other logistics cost per shipment (USD)","number","250"),
+  makeField("kgShipment","Kg per shipment","number","6000")
+].join("");
+
+$("logisticsResults").innerHTML=[
+  '<div class="k"><span>Logistics cost / kg</span><b id="logPerKg">Not entered</b></div>',
+  '<div class="k"><span>Estimated landed cost / kg</span><b id="landedKg">Not entered</b></div>',
+  '<div class="k"><span>Estimated logistics / year</span><b id="logYear">Not entered</b></div>'
+].join("");
+
+const ESI={
+  "2020":{France:32.26,"South Korea":16.64,USA:25.00},
+  "2021":{France:35.69,"South Korea":18.20,USA:27.65},
+  "2022":{France:29.52,"South Korea":20.61,USA:20.55},
+  "2023":{France:16.62,"South Korea":25.80,USA:13.47},
+  "2024":{France:25.02,"South Korea":29.18,USA:19.47},
+  "2025":{France:38.16,"South Korea":38.19,USA:29.30}
+};
+function updateESI(){
+  const year=$("esiYear").value, rival=$("esiRival").value, row=ESI[year];
+  const sorted=Object.entries(row).sort((a,b)=>b[1]-a[1]);
+  $("esiFocus").textContent=f(row[rival],2)+" / 100";
+  $("esiLeader").textContent=sorted[0][0]+" · "+f(sorted[0][1],2);
+  $("esiInterpretation").textContent=year+": closest destination-pattern rival is "+sorted[0][0]+" ("+f(sorted[0][1],2)+"); "+sorted[1][0]+" follows at "+f(sorted[1][1],2)+".";
+  $("esiBars").innerHTML=sorted.map(([name,val])=>`<div class="k"><span>${name}</span><b>${f(val,2)}</b><div style="height:7px;background:var(--bd);border-radius:8px;overflow:hidden;margin-top:5px"><div style="height:7px;width:${val}%;background:var(--ac);border-radius:8px"></div></div></div>`).join("");
+}
+$("esiYear").addEventListener("change",updateESI);
+$("esiRival").addEventListener("change",updateESI);
+updateESI();
+
+function updateExtras(){
+  const kg=+$("kgShipment").value;
+  const logisticsEntered=["freightShipment","insuranceShipment","otherShipment","kgShipment"].some(id=>$(id).value!=="");
+  if(kg>0 && logisticsEntered){
+    const total=(+$("freightShipment").value||0)+(+$("insuranceShipment").value||0)+(+$("otherShipment").value||0);
+    const perKg=total/kg;
+    $("logPerKg").textContent="$"+f(perKg,2);
+    $("landedKg").textContent="$"+f((+$("pr").value||0)+perKg,2);
+    const annualVol=(+$("upw").value||0)*Math.max(0,(+$("wk").value||0)-(+$("dt").value||0))*(+$("sf").value||0)/100;
+    $("logYear").textContent="$"+f(total*Math.ceil(annualVol/kg),2);
+  } else {
+    $("logPerKg").textContent="Not entered";
+    $("landedKg").textContent="Not entered";
+    $("logYear").textContent="Not entered";
+  }
+}
+
+function updateSection7(){
+  const rawRate=$("saudiTariff")?.value ?? "5";
+  const rate=rawRate==="" ? null : Number(rawRate);
+  const fob=Number($("pr")?.value || 0);
+  const fmt=(v)=>"US$"+f(v,2)+"/kg";
+  const germanyPrice=fob;
+  const saudiPrice=rate===null ? null : fob*(1+rate/100);
+  const germanyDuty=0;
+  const saudiDuty=rate===null ? null : fob*rate/100;
+  $("s7GermanyRate").textContent="0% duty";
+  $("s7GermanyPrice").textContent=fmt(germanyPrice);
+  $("s7GermanyDuty").textContent=fmt(germanyDuty);
+  $("s7SaudiRate").textContent=rate===null ? "Tariff not entered" : f(rate,2)+"% duty";
+  $("s7SaudiPrice").textContent=saudiPrice===null ? "Not calculated" : fmt(saudiPrice);
+  $("s7SaudiDuty").textContent=saudiDuty===null ? "Not calculated" : fmt(saudiDuty);
+  const scale=rate===null ? 0 : Math.max(0,Math.min(100,rate*20));
+  $("s7GermanyBar").style.width="0%";
+  $("s7SaudiBar").style.width=scale+"%";
+  $("s7FigureNote").textContent=rate===null
+    ? "Enter the Saudi applied tariff to calculate its tariff-adjusted indicative price. Figures exclude freight, insurance, VAT and other import charges."
+    : "At the current FOB price, Saudi customs duty adds "+fmt(saudiDuty)+" compared with Germany's 0% standard duty. Figures exclude freight, insurance, VAT and other import charges.";
+  $("s7DecisionGermany").textContent=fmt(germanyPrice);
+  $("s7DecisionRate").textContent=rate===null ? "not entered" : f(rate,2)+"%";
+  $("s7DecisionSaudi").textContent=saudiPrice===null ? "not calculated" : fmt(saudiPrice);
+}
+function refreshAll(){run();updateExtras();updateSection7();}
+document.querySelectorAll("input").forEach(e=>e.addEventListener("input",refreshAll));
+document.querySelectorAll("select").forEach(e=>e.addEventListener("change",refreshAll));
+
+// Do not display unverified tariff or NTM placeholders as zero.
+const oldRun=run;
+run=function(){
+  oldRun();
+  const mfn=$("mfn").value, pref=$("pf").value, ntm=$("ntm").value;
+  const market=D[+$("mk").value];
+  const appliedRate = pref !== "" ? +pref : (mfn !== "" ? +mfn : null);
+  const tariffPrice = appliedRate === null ? "Not calculated" : "$"+f((+$("pr").value||0)*(1+appliedRate/100),2)+"/kg";
+  $("ac2").innerHTML=`Selected destination: <b>${market.n}</b>. India MFN/applied tariff: <b>${mfn===""?"Not entered":f(+mfn,2)+"%"}</b>; India preferential tariff: <b>${pref===""?"Not entered / not applicable":f(+pref,2)+"%"}</b>; China tariff: <b>${$("r1").value===""?"Not entered":f(+$("r1").value,2)+"%"}</b>; South Korea tariff: <b>${$("r2").value===""?"Not entered":f(+$("r2").value,2)+"%"}</b>; tariff-adjusted indicative FOB price: <b>${tariffPrice}</b>; ${market.n} import unit value: $${f(market.u,2)}/kg; NTM count: <b>${ntm===""?"Not verified":f(+ntm)}</b>.`;
+};
+// Explicit market-share listener: update the top-down capacity figures immediately.
+$("sh").addEventListener("input",()=>{run();});
+$("sh").addEventListener("change",()=>{run();});
+refreshAll();
+</script></body></html>
